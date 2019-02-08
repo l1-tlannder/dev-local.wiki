@@ -25,3 +25,11 @@ root@dev01:~# cat /etc/hosts
 127.0.0.1	localhost
 192.168.56.10	dev01.loc dev01
 ```
+## Configure security
+upload your private key
+```
+mkdir ~/.ssh && chmod 0700 ~/.ssh && touch ~/.ssh/authorized_keys && chmod 0600 ~/.ssh/authorized_keys
+
+root@dev01:~# cat .ssh/authorized_keys
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICwcbCH5ODGKcrarBuSlmuiejF9bTvZXQdl6tkNAoVJe tlannder@CAN-JLC-NPHV2R
+```
