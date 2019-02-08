@@ -55,3 +55,8 @@ mv 10-powerline-symbols.conf ~/.config/fontconfig/conf.d/
 ```
 sudo apt install python-pip
 ```
+
+## Install pipenv
+```
+pip install --user pipenv
+```
