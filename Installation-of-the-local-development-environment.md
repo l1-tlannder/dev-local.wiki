@@ -38,4 +38,5 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICwcbCH5ODGKcrarBuSlmuiejF9bTvZXQdl6tkNAoVJe
 apt-get -y install zsh git-core
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 git clone https://github.com/bhilburn/powerlevel9k.git ~/.oh-my-zsh/custom/themes/powerlevel9k
+sed -i 's/^ZSH_THEME.*/ZSH_THEME="powerlevel9k\/powerlevel9k"/g' ~/.zshrc
 ```
