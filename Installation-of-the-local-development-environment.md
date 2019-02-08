@@ -45,6 +45,6 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 
 ## Install powerlevel9k
 ```
-git clone https://github.com/bhilburn/powerlevel9k.git ~/.oh-my-zsh/custom/themes/powerlevel9k
-sed -i 's/^ZSH_THEME.*/ZSH_THEME="powerlevel9k\/powerlevel9k"/g' ~/.zshrc
+git clone https://github.com/bhilburn/powerlevel9k.git ~/powerlevel9k
+echo 'source  ~/powerlevel9k/powerlevel9k.zsh-theme' >> ~/.zshrc
 ```
