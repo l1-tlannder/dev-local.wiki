@@ -50,3 +50,8 @@ fc-cache -vf ~/.local/share/fonts/
 mkdir -pv ~/.config/fontconfig/conf.d/
 mv 10-powerline-symbols.conf ~/.config/fontconfig/conf.d/
 ```
+
+## Install python2.7
+```
+sudo apt install python-pip
+```
