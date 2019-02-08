@@ -7,6 +7,20 @@ dev01
 ```
 * Configure static IP
 ```
+root@dev01:~# cat /etc/netplan/01-netcfg.yaml
+# This file describes the network interfaces available on your system
+# For more information, see netplan(5).
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s3:
+      dhcp4: yes
+    enp0s8:
+      addresses: [192.168.56.10/24]
+      dhcp4: no
+
+
 root@dev01:~# cat /etc/hosts
 127.0.0.1	localhost
 192.168.56.10	dev01.loc dev01
