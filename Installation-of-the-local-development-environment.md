@@ -35,16 +35,18 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICwcbCH5ODGKcrarBuSlmuiejF9bTvZXQdl6tkNAoVJe
 ```
 ## Install Zsh
 ```
-apt-get -y install zsh git-core
-```
+sudo apt-get update
+sudo apt-get -y install zsh git-core curl fontconfig
 
-## Install oh-my-zsh
-```
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
-```
+chsh -s $(which zsh)
 
-## Install powerlevel9k
-```
+sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 git clone https://github.com/bhilburn/powerlevel9k.git ~/.oh-my-zsh/custom/themes/powerlevel9k
-echo 'source  ~/.oh-my-zsh/custom/themes/powerlevel9k/powerlevel9k.zsh-theme' >> ~/.zshrc
+wget https://github.com/powerline/powerline/raw/develop/font/PowerlineSymbols.otf
+wget https://github.com/powerline/powerline/raw/develop/font/10-powerline-symbols.conf
+mkdir -pv ~/.local/share/fonts/
+mv PowerlineSymbols.otf ~/.local/share/fonts/
+fc-cache -vf ~/.local/share/fonts/
+mkdir -pv ~/.config/fontconfig/conf.d/
+mv 10-powerline-symbols.conf ~/.config/fontconfig/conf.d/
 ```
