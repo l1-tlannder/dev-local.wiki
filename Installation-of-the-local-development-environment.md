@@ -51,8 +51,24 @@ mv 10-powerline-symbols.conf ~/.config/fontconfig/conf.d/
 fc-cache -vf ~/.local/share/fonts/
 ```
 
-## automatic updates
+## Enable automatic updates
 ```
+sudo apt install unattended-upgrades
+
+# update your email
+/etc/apt/apt.conf.d/50unattended-upgrades
+...
+Unattended-Upgrade::Mail "user@example.org";
+
+# enable auto updates
+cat /etc/apt/apt.conf.d/20auto-upgrades
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Download-Upgradeable-Packages "1";
+APT::Periodic::AutocleanInterval "7";
+APT::Periodic::Unattended-Upgrade "1";
+
+# check the installation
+sudo unattended-upgrades --dry-run --debug
 ```
 
 
