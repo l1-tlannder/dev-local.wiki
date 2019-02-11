@@ -82,7 +82,10 @@ Make sure to add the pipenv executable to the path
 export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 ```
 
-## Install pipenv
+## create Python development virtual environment and install some useful packages
 ```
-pip install --user pipenv
+cd $HOME && \
+mkdir -p py3-venv-dev && \
+cd py3-venv-dev
+pipenv install awscli boto requests pybase64
 ```
