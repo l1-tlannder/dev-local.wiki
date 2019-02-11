@@ -86,6 +86,6 @@ export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 ```
 cd $HOME && \
 mkdir -p py3-venv-dev && \
-cd py3-venv-dev
+cd py3-venv-dev && \
 pipenv install awscli boto requests pybase64
 ```
