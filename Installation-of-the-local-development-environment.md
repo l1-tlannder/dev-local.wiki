@@ -89,3 +89,14 @@ mkdir -p py3-venv-dev && \
 cd py3-venv-dev && \
 pipenv install awscli boto requests pybase64
 ```
+
+# install nvm
+```
+cd $HOME && \
+git clone https://github.com/lukechilds/zsh-nvm.git ~/.zsh-nvm
+```
+
+# Then source it in your .zshrc 
+```
+source ~/.zsh-nvm/zsh-nvm.plugin.zsh
+```
