@@ -72,9 +72,14 @@ sudo unattended-upgrades --dry-run --debug
 ```
 
 
-## Install python2.7
+## install pip
 ```
-sudo apt install python-pip
+sudo apt install python3-pip
+```
+Make sure to add the pipenv executable to the path
+```
+~/.zshrc
+export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 ```
 
 ## Install pipenv
