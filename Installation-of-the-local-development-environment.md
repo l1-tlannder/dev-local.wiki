@@ -109,7 +109,7 @@ tar -C /usr/local -xzf go1.11.5.linux-amd64.tar.gz
 ```
 * update PATH to include `$HOME:/go/bin:/usr/local/go/bin`
 
-# Installing Terraform
+## installing Terraform
 ```
 mkdir -p $HOME/downloads && \
 cd $HOME/downloads && \
