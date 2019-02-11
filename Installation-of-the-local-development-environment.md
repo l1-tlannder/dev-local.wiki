@@ -100,3 +100,11 @@ git clone https://github.com/lukechilds/zsh-nvm.git ~/.zsh-nvm
 ```
 source ~/.zsh-nvm/zsh-nvm.plugin.zsh
 ```
+## install go
+```
+cd $HOME && \
+curl -O "https://dl.google.com/go/go1.11.5.linux-amd64.tar.gz" && \
+mkdir -pv $HOME/go/{src,pkg,bin} && \
+tar -C /usr/local -xzf go1.11.5.linux-amd64.tar.gz
+```
+* update PATH to include `$HOME:/go/bin:/usr/local/go/bin`
