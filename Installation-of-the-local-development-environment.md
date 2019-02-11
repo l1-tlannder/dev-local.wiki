@@ -51,6 +51,11 @@ mv 10-powerline-symbols.conf ~/.config/fontconfig/conf.d/
 fc-cache -vf ~/.local/share/fonts/
 ```
 
+## automatic updates
+```
+```
+
+
 ## Install python2.7
 ```
 sudo apt install python-pip
