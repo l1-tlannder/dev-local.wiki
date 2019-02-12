@@ -171,3 +171,12 @@ docker run hello-world
 ```
 apt install openjdk-8-jdk
 ```
+
+## install Maven
+```
+mkdir -p $HOME/downloads && \
+cd $HOME/downloads && \
+curl -O http://httpd-mirror.sergal.org/apache/maven/maven-3/3.6.0/binaries/apache-maven-3.6.0-bin.tar.gz && \
+tar -C /usr/local -xzf apache-maven-3.6.0-bin.tar.gz
+```
+* update PATH to include `$HOME:/go/bin:/usr/local/apache-maven-3.6.0/bin`
