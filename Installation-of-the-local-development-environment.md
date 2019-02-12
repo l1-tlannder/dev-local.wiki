@@ -1,5 +1,25 @@
+# Overview
+This repo is intended to create a complete DevOps tooling machine!
+
+# What is included?
+* [Ubuntu LTS](https://www.ubuntu.com/)
+* Encrypted drive
+* Unattended OS upgrades
+* [Go](https://golang.org/)
+* [nvm](https://github.com/creationix/nvm)
+* [Terraform](https://www.terraform.io/)
+* [Zsh](https://www.zsh.org/)
+* [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
+* [powerlevel9k](https://github.com/bhilburn/powerlevel9k)
+* [pip](https://pip.pypa.io/en/stable/)
+* [pipenv](https://pipenv.readthedocs.io/en/latest/)
+* []()
+
+
+# Installation
+
 * Install [virtualbox](https://www.virtualbox.org/)
-* Download Ubuntu LTS
+* Download Ubuntu LTS ISO
 * Update the hosts file
 ```
 root@dev01:~# cat /etc/hostname
@@ -70,7 +90,6 @@ APT::Periodic::Unattended-Upgrade "1";
 # check the installation
 sudo unattended-upgrades --dry-run --debug
 ```
-
 
 ## install pip
 ```
