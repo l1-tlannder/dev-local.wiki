@@ -5,18 +5,16 @@ This repo is intended to create a complete DevOps tooling machine!
 * [Ubuntu LTS](https://www.ubuntu.com/)
 * Encrypted drive
 * Unattended OS upgrades
+* [AWS CLI](https://aws.amazon.com/cli/)
+* [Terraform](https://www.terraform.io/)
 * [Go](https://golang.org/)
 * [nvm](https://github.com/creationix/nvm)
-* [Terraform](https://www.terraform.io/)
 * [Zsh](https://www.zsh.org/)
 * [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 * [powerlevel9k](https://github.com/bhilburn/powerlevel9k)
 * [pip](https://pip.pypa.io/en/stable/)
 * [pipenv](https://pipenv.readthedocs.io/en/latest/)
-* []()
-* []()
-* []()
-
+* [Docker](https://www.docker.com/)
 
 # Installation
 
