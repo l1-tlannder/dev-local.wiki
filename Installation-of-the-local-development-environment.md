@@ -14,6 +14,8 @@ This repo is intended to create a complete DevOps tooling machine!
 * [pip](https://pip.pypa.io/en/stable/)
 * [pipenv](https://pipenv.readthedocs.io/en/latest/)
 * []()
+* []()
+* []()
 
 
 # Installation
