@@ -166,3 +166,8 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io
 # verify installation
 docker run hello-world
 ```
+
+## install Java JDK
+```
+apt install openjdk-8-jdk
+```
