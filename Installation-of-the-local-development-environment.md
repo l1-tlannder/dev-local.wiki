@@ -115,7 +115,7 @@ cd $HOME && \
 git clone https://github.com/lukechilds/zsh-nvm.git ~/.zsh-nvm
 ```
 
-# Then source it in your .zshrc 
+## Then source it in your .zshrc 
 ```
 source ~/.zsh-nvm/zsh-nvm.plugin.zsh
 ```
