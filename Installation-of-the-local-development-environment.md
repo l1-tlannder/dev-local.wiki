@@ -180,3 +180,9 @@ curl -O http://httpd-mirror.sergal.org/apache/maven/maven-3/3.6.0/binaries/apach
 tar -C /usr/local -xzf apache-maven-3.6.0-bin.tar.gz
 ```
 * update PATH to include `$HOME:/go/bin:/usr/local/apache-maven-3.6.0/bin`
+
+# Post installation config
+```
+git config --global user.name "Your Name"
+git config --global user.email johndoe@example.com
+```
