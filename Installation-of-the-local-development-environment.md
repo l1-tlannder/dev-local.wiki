@@ -186,3 +186,16 @@ tar -C /usr/local -xzf apache-maven-3.6.0-bin.tar.gz
 git config --global user.name "Your Name"
 git config --global user.email johndoe@example.com
 ```
+
+## SSHFS
+install sshfs inside the VM
+```
+apt-get install sshfs
+```
+
+On your host (MAC) install FUSE and SSHFS [osxfuse.github.io](http://osxfuse.github.io/)
+Mount your working directory for easy access
+```
+sudo mkdir /Volumes/dev01
+sudo sshfs -o allow_other,defer_permissions,reconnect,fsname=dev01 dev01:/ /Volumes/dev01
+```
