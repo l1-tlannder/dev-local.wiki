@@ -55,6 +55,13 @@ mkdir ~/.ssh && chmod 0700 ~/.ssh && touch ~/.ssh/authorized_keys && chmod 0600 
 root@dev01:~# cat .ssh/authorized_keys
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICwcbCH5ODGKcrarBuSlmuiejF9bTvZXQdl6tkNAoVJe tlannder@CAN-JLC-NPHV2R
 ```
+
+## install basic tools
+```
+apt update && \
+apt install -y tree
+```
+
 ## Install Zsh
 ```
 sudo apt-get update
@@ -209,5 +216,4 @@ cd $HOME/github.com/ansible && \
 git clone https://github.com/ansible/ansible.git --recursive && \
 cd $HOME/github.com/ansible/ansible && \
 git checkout -b stable-2.7
-
 ```
