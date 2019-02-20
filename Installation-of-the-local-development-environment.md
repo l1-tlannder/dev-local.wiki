@@ -4,6 +4,7 @@ This repo is intended to create a complete DevOps tooling machine!
 # What is included?
 * [Ubuntu LTS](https://www.ubuntu.com/)
 * Encrypted drive
+* SSHFS
 * Unattended OS upgrades
 * [AWS CLI](https://aws.amazon.com/cli/)
 * [Terraform](https://www.terraform.io/)
@@ -15,6 +16,7 @@ This repo is intended to create a complete DevOps tooling machine!
 * [pip](https://pip.pypa.io/en/stable/)
 * [pipenv](https://pipenv.readthedocs.io/en/latest/)
 * [Docker](https://www.docker.com/)
+* [Ansible](https://www.ansible.com/)
 
 # Installation
 
@@ -198,4 +200,14 @@ Mount your working directory for easy access
 ```
 sudo mkdir /Volumes/dev01
 sudo sshfs -o allow_other,defer_permissions,reconnect,fsname=dev01 dev01:/ /Volumes/dev01
+```
+
+# Ansible installation
+```
+mkdir -p $HOME/github.com/ansible && \
+cd $HOME/github.com/ansible && \
+git clone https://github.com/ansible/ansible.git --recursive && \
+cd $HOME/github.com/ansible/ansible && \
+git checkout -b stable-2.7
+
 ```
