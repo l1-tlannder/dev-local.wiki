@@ -8,7 +8,6 @@ This repo is intended to create a complete DevOps tooling machine!
 * Unattended OS upgrades
 * [AWS CLI](https://aws.amazon.com/cli/)
 * [Terraform](https://www.terraform.io/)
-* [Go](https://golang.org/)
 * [nvm](https://github.com/creationix/nvm)
 * [Zsh](https://www.zsh.org/)
 * [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
@@ -17,6 +16,9 @@ This repo is intended to create a complete DevOps tooling machine!
 * [pipenv](https://pipenv.readthedocs.io/en/latest/)
 * [Docker](https://www.docker.com/)
 * [Ansible](https://www.ansible.com/)
+* [Go](https://golang.org/)
+* Java
+* Python
 
 # Installation
 
